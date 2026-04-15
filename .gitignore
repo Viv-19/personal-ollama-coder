@@ -1,0 +1,21 @@
+# Model files (too large for git)
+model/*.gguf
+
+# Training checkpoints
+adapters/checkpoint-*/optimizer.pt
+adapters/checkpoint-*/scheduler.pt
+adapters/checkpoint-*/rng_state.pth
+adapters/checkpoint-*/training_args.bin
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

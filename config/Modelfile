@@ -1,0 +1,21 @@
+# 1. Point to your local GGUF file
+# ⚠️ UPDATE THIS PATH to where you saved the model on your machine
+FROM "c:/Users/vives/OneDrive/Desktop/capstone project/finetuning/finetunning for code generation llama 3b/finetunning for code genration llama 3.2 3b/model/code-llama-3b-Q4_K_M.gguf"
+
+# 2. Set inference parameters optimized for coding
+PARAMETER temperature 0.2
+PARAMETER num_ctx 2048
+PARAMETER stop "### Instruction:"
+PARAMETER stop "### Input:"
+PARAMETER stop "### Response:"
+
+# 3. Define the exact prompt structure we trained it on
+TEMPLATE """### Instruction:
+{{ if .System }}{{ .System }}
+{{ end }}{{ .Prompt }}
+
+### Response:
+"""
+
+# 4. Give your assistant an identity
+SYSTEM """You are an elite, highly precise coding assistant. You write clean, optimal, and strictly correct Python code."""

@@ -1,0 +1,17 @@
+# Core ML Framework
+torch>=2.1.0
+transformers>=4.40.0
+peft>=0.10.0
+trl>=0.8.0
+
+# Quantization
+bitsandbytes>=0.43.0
+
+# Data
+datasets>=2.19.0
+
+# HuggingFace Auth
+huggingface_hub>=0.23.0
+
+# GGUF Conversion
+gguf>=0.6.0

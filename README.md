@@ -44,7 +44,7 @@
 
 ```bash
 # 1. Clone this repo
-git clone <repo-url> && cd vivesh_ml_output
+git clone <repo-url> 
 
 # 2. Edit config/Modelfile — update the FROM path to your local GGUF location
 #    e.g., FROM "/home/user/vivesh_ml_output/model/code-llama-3b-Q4_K_M.gguf"
